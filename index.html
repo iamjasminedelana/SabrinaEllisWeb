@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V4XY7ZBHZ8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('consent', 'default', { 'analytics_storage': 'denied' });
+  try{ if(localStorage.getItem('cookie-consent')==='accepted'){ gtag('consent','update',{'analytics_storage':'granted'}); } }catch(e){}
+  gtag('config', 'G-V4XY7ZBHZ8');
+</script>
+
+<title>Dr. Sabrina J. Ellis</title>
+<meta name="description" content="Dr. Sabrina J. Ellis &mdash; organizational development and leadership transformation change agent, keynote speaker, author, and certified coach. Building Positive Relationships." />
+<link rel="canonical" href="https://thesabrinajellis.com/" />
+
+<!-- Favicons -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="shortcut icon" href="favicon.ico" />
+
+<!-- Open Graph / social share -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Dr. Sabrina J. Ellis" />
+<meta property="og:title" content="Dr. Sabrina J. Ellis &mdash; Building Positive Relationships" />
+<meta property="og:description" content="Leadership transformation change agent, keynote speaker, author, and certified coach." />
+<meta property="og:url" content="https://thesabrinajellis.com/" />
+<meta property="og:image" content="https://thesabrinajellis.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dr. Sabrina J. Ellis &mdash; Building Positive Relationships" />
+<meta name="twitter:description" content="Leadership transformation change agent, keynote speaker, author, and certified coach." />
+<meta name="twitter:image" content="https://thesabrinajellis.com/og-image.jpg" />
+
+<!-- Google Search Console: paste your verification token in content="" -->
+<meta name="google-site-verification" content="REPLACE_WITH_VERIFICATION_TOKEN" />
+
+<!-- Structured data: helps Google show the correct name + photo -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Dr. Sabrina J. Ellis","jobTitle":"Leadership Transformation Coach, Keynote Speaker & Author","url":"https://thesabrinajellis.com/","image":"https://thesabrinajellis.com/og-image.jpg","description":"Organizational development and leadership transformation change agent, keynote speaker, author, and certified coach."}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ivory:#FBF7F2;
+    --ivory-deep:#F4ECE3;
+    --blush:#EFD9DB;
+    --blush-soft:#F7E9EA;
+    --salmon:#D98C95;
+    --salmon-deep:#C2727C;
+    --sage:#A9BBA4;
+    --sage-soft:#DCE5D6;
+    --green-deep:#5C7059;
+    --ink:#33302C;
+    --ink-soft:#615B53;
+    --gold:#C9A86A;
+    --line:#E4D8CC;
+    --white:#FFFFFF;
+
+    /* IMAGES — swap filenames here. Alternates in folder:
+       hero.jpg (seated), alt-green-pockets.jpg, about.jpg */
+    --hero-photo: url('alt-green-arms.jpg');
+    --about-photo: url('about.jpg');
+
+    --serif-display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --serif-body:'EB Garamond', Georgia, 'Times New Roman', serif;
+    --maxw:1200px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--ivory);color:var(--ink);
+    font-family:var(--serif-body);font-size:19px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{font-family:var(--serif-display);font-weight:500;line-height:1.06;margin:0;}
+  p{margin:0 0 1.15rem;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 40px;}
+
+  /* editorial section index, e.g. 01 — Welcome */
+  .idx{
+    display:flex;align-items:center;gap:.9rem;
+    text-transform:uppercase;letter-spacing:.32em;font-size:.72rem;font-weight:600;
+    color:var(--salmon-deep);font-family:var(--serif-body);margin:0 0 1.5rem;
+  }
+  .idx .n{font-family:var(--serif-display);font-size:1.05rem;letter-spacing:0;font-weight:600;}
+  .idx::after{content:"";flex:0 0 64px;height:1px;background:var(--gold);}
+  .idx.solo::after{display:none;}
+  .goldrule{width:120px;height:1px;background:var(--gold);border:0;margin:1.6rem 0;}
+
+  /* photo with offset block (the editorial signature) */
+  .figure{position:relative;}
+  .figure::before{content:"";position:absolute;inset:26px -26px -26px 26px;background:var(--sage-soft);z-index:0;}
+  .figure img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;}
+
+  /* ---------- NAV ---------- */
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(251,247,242,.94);backdrop-filter:blur(8px);transition:box-shadow .35s;}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:78px;border-bottom:1px solid var(--line);}
+  .brand{font-family:var(--serif-body);text-transform:uppercase;letter-spacing:.32em;font-size:.86rem;font-weight:600;color:var(--ink);}
+  .brand span{color:var(--salmon-deep);}
+  .nav-links{display:flex;gap:2.6rem;align-items:center;}
+  .nav-links a{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-soft);transition:color .25s;}
+  .nav-links a:hover{color:var(--salmon-deep);}
+  .nav-cta{border:1px solid var(--green-deep);color:var(--green-deep)!important;padding:.55rem 1.1rem;transition:all .25s;}
+  .nav-cta:hover{background:var(--green-deep);color:var(--ivory)!important;}
+  header.nav.scrolled{box-shadow:0 6px 24px -18px rgba(51,48,44,.5);}
+
+  .btn{
+    display:inline-block;font-family:var(--serif-body);font-size:.78rem;letter-spacing:.24em;
+    text-transform:uppercase;padding:.95rem 2rem;cursor:pointer;transition:all .28s ease;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--salmon-deep);color:var(--white);}
+  .btn-primary:hover{background:var(--salmon);}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink);color:var(--ivory);}
+  .btn-light{background:var(--ivory);color:var(--green-deep);}
+  .btn-light:hover{background:var(--blush);color:var(--ink);}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:78px 0 96px;}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:72px;align-items:center;}
+  .hero h1{font-size:clamp(3.4rem,7vw,6.6rem);font-weight:600;letter-spacing:.004em;}
+  .hero h1 .it{font-style:italic;font-weight:500;color:var(--salmon-deep);}
+  .hero .tagline{font-style:italic;font-size:clamp(1.4rem,2.5vw,2rem);color:var(--green-deep);margin:.2rem 0 0;}
+  .hero .lede{font-size:1.16rem;color:var(--ink-soft);max-width:40ch;margin-top:1.6rem;}
+  .hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.1rem;}
+  .hero-foot{margin-top:2.6rem;text-transform:uppercase;letter-spacing:.3em;font-size:.7rem;color:var(--sage);}
+  .hero .figure{aspect-ratio:4/5;}
+  .hero .figure img{object-position:center 12%;}
+
+  /* ---------- ABOUT ---------- */
+  .about{padding:96px 0;background:var(--ivory-deep);}
+  .about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:78px;align-items:start;}
+  .about .figure{position:sticky;top:108px;aspect-ratio:3/4;}
+  .about .figure::before{inset:24px 24px -24px -24px;background:var(--blush);}
+  .about h2{font-size:clamp(2.2rem,4vw,3.1rem);margin-bottom:.2rem;}
+  .about .body{column-gap:48px;}
+  .about .body .first{font-size:1.16rem;}
+  .about .body .first::first-letter{font-family:var(--serif-display);float:left;font-size:4.4rem;line-height:.74;padding:.3rem .5rem 0 0;color:var(--salmon-deep);font-weight:600;}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2.4rem;border-top:1px solid var(--line);}
+  .facts li{list-style:none;padding:1.5rem 1.4rem 0;border-left:1px solid var(--line);}
+  .facts li:first-child{border-left:0;padding-left:0;}
+  .facts .num{font-family:var(--serif-display);font-size:2.1rem;color:var(--green-deep);display:block;line-height:1;margin-bottom:.45rem;}
+  .facts .cap{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);}
+
+  /* ---------- BOOKS (editorial index) ---------- */
+  .books{padding:96px 0;}
+  .books-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:2.4rem;}
+  .books-head h2{font-size:clamp(2.2rem,4vw,3.1rem);}
+  .books-head p{margin:0;color:var(--ink-soft);font-style:italic;max-width:30ch;}
+  .work{display:grid;grid-template-columns:64px 110px 1fr;gap:30px;align-items:center;padding:30px 0;border-top:1px solid var(--line);}
+  .work:last-child{border-bottom:1px solid var(--line);}
+  .work .wn{font-family:var(--serif-display);font-size:1.5rem;color:var(--gold);}
+  .work .cover{aspect-ratio:2/3;background:linear-gradient(160deg,var(--blush) 0%,var(--sage-soft) 100%);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;}
+  .work:nth-child(3) .cover{background:linear-gradient(160deg,var(--sage-soft) 0%,var(--blush) 100%);}
+  .work:nth-child(4) .cover{background:linear-gradient(160deg,var(--blush-soft) 0%,var(--sage) 100%);}
+  .work:nth-child(5) .cover{background:linear-gradient(160deg,var(--sage) 0%,var(--blush) 100%);}
+  .work .cover{position:relative;overflow:hidden;}
+  .work .cover span{font-style:italic;font-size:.72rem;color:rgba(51,48,44,.5);}
+  .work .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .work .cover:hover img{transform:scale(1.03);transition:transform .4s ease;}
+  .work h3 a{transition:color .2s;}
+  .work h3 a:hover{color:var(--salmon-deep);}
+  .work .amz{display:inline-block;margin-top:.55rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--salmon-deep);border-bottom:1px solid var(--line);padding-bottom:1px;}
+  .work .amz:hover{border-color:var(--salmon-deep);}
+  .work h3{font-size:1.55rem;margin-bottom:.25rem;}
+  .work .role{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--salmon-deep);margin:0 0 .35rem;}
+  .work p{margin:0;color:var(--ink-soft);font-size:1rem;}
+
+  /* ---------- CONTACT ---------- */
+  .contact{padding:96px 0;background:var(--green-deep);color:var(--ivory);}
+  .contact .idx{color:var(--blush);}
+  .contact .idx::after{background:var(--blush);}
+  .contact h2{color:var(--ivory);font-size:clamp(2.4rem,4.4vw,3.4rem);}
+  .contact .goldrule{background:var(--blush);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:2rem;}
+  .contact-card h3{color:var(--ivory);font-size:1.7rem;margin-bottom:.7rem;}
+  .contact-card p{color:#E9E2D7;}
+  .contact-card .label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--blush);margin-bottom:.3rem;}
+  .contact-card a.linkline{color:var(--ivory);border-bottom:1px solid rgba(239,217,219,.5);padding-bottom:1px;}
+  .contact-card a.linkline:hover{border-color:var(--blush);}
+  .contact-card .btn-light{margin-top:1rem;}
+  .sub-form{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap;}
+  .sub-form input{flex:1 1 200px;min-width:0;font-family:var(--serif-body);font-size:1rem;padding:.85rem 1rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.96);color:var(--ink);}
+  .sub-form input::placeholder{color:#8b857c;}
+
+  /* ---------- BOOKING FORM ---------- */
+  .booking{padding:96px 0;background:var(--ivory);}
+  .booking h2{font-size:clamp(2.2rem,4vw,3.1rem);}
+  .booking .lead{color:var(--ink-soft);max-width:52ch;margin-top:.4rem;}
+  .bk-form{margin-top:1rem;}
+  .bk-group{margin-top:2.6rem;}
+  .bk-group .glabel{display:flex;align-items:center;gap:.9rem;text-transform:uppercase;letter-spacing:.26em;font-size:.7rem;font-weight:600;color:var(--green-deep);margin:0 0 1.3rem;}
+  .bk-group .glabel::after{content:"";flex:1;height:1px;background:var(--line);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px 26px;}
+  .field{display:flex;flex-direction:column;min-width:0;}
+  .field.full{grid-column:1/-1;}
+  .field label{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.45rem;}
+  .field label .req{color:var(--salmon-deep);}
+  .field input,.field select,.field textarea{font-family:var(--serif-body);font-size:1.02rem;padding:.72rem .85rem;border:1px solid var(--line);background:var(--white);color:var(--ink);border-radius:0;transition:border-color .2s;}
+  .field textarea{min-height:130px;resize:vertical;line-height:1.6;}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--salmon-deep);}
+  .field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23615B53' stroke-width='1.6'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.4rem;}
+  .radio-row{display:flex;gap:1.6rem;align-items:center;padding-top:.5rem;}
+  .radio-row label{display:flex;align-items:center;gap:.5rem;text-transform:none;letter-spacing:0;font-size:1rem;color:var(--ink);margin:0;cursor:pointer;}
+  .radio-row input{accent-color:var(--salmon-deep);}
+  .bk-submit{margin-top:2.4rem;display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;}
+  .bk-note{font-size:.92rem;color:var(--ink-soft);font-style:italic;}
+  .bk-thanks{display:none;margin-top:1.4rem;padding:1.1rem 1.4rem;border-left:3px solid var(--green-deep);background:var(--ivory-deep);color:var(--green-deep);}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+
+  /* ---------- FOOTER ---------- */
+  footer.site{background:var(--ink);color:#cabfb2;text-align:center;padding:56px 0;}
+  footer.site .fbrand{font-family:var(--serif-body);text-transform:uppercase;letter-spacing:.32em;font-size:.9rem;color:var(--ivory);margin-bottom:.7rem;}
+  footer.site .fbrand span{color:var(--salmon);}
+  footer.site .ftag{font-family:var(--serif-display);font-style:italic;font-size:1.5rem;color:var(--sage);margin-bottom:1.3rem;}
+  footer.site .fmeta{font-size:.84rem;}
+  footer.site a{color:#cabfb2;border-bottom:1px solid rgba(202,191,178,.35);}
+  footer.site .credit{margin-top:1.4rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#7d756a;}
+
+  /* ---------- COOKIE BAR ---------- */
+  .cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:200;background:rgba(51,48,44,.97);color:#EDE6DB;padding:16px 24px;display:none;}
+  .cookie-bar.show{display:block;}
+  .cookie-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center;}
+  .cookie-inner p{margin:0;font-size:.96rem;flex:1 1 320px;color:#EDE6DB;}
+  .cookie-actions{display:flex;gap:10px;}
+  .cookie-bar .btn{padding:.62rem 1.4rem;font-size:.72rem;}
+  .cookie-bar .btn-accept{background:var(--salmon-deep);color:#fff;border:1px solid var(--salmon-deep);}
+  .cookie-bar .btn-accept:hover{background:var(--salmon);}
+  .cookie-bar .btn-decline{background:transparent;color:#EDE6DB;border:1px solid rgba(255,255,255,.4);}
+  .cookie-bar .btn-decline:hover{background:rgba(255,255,255,.12);}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:920px){
+    body{font-size:18px;}
+    .nav-links{display:none;}
+    .hero{padding:40px 0 48px;}
+    .hero-grid{grid-template-columns:1fr;gap:36px;}
+    .hero .figure{order:-1;max-width:460px;}
+    .about{padding:52px 0;}
+    .about-grid{grid-template-columns:1fr;gap:32px;}
+    .about .figure{position:relative;top:auto;max-width:420px;}
+    .hero .figure::before{inset:0 -16px 0 16px;}
+    .about .figure::before{inset:0 16px 0 -16px;}
+    .about .body{column-count:1;}
+    .facts{grid-template-columns:1fr 1fr;}
+    .facts li:nth-child(3){border-left:0;padding-left:0;}
+    .contact-grid{grid-template-columns:1fr;gap:34px;}
+    .grid2,.grid3{grid-template-columns:1fr;}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 24px;}
+    .facts{grid-template-columns:1fr;}
+    .facts li{border-left:0;padding-left:0;}
+    .work{grid-template-columns:46px 84px 1fr;gap:18px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Sabrina J. <span>Ellis</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#books">Books</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="nav-cta">Book Dr. Ellis</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="idx"><span class="n">01</span> Welcome</p>
+      <h1>Dr. Sabrina<br>J. <span class="it">Ellis</span></h1>
+      <p class="tagline">Leadership transformation.<br>Purpose. Renewal.</p>
+      <p class="lede">A change agent for organizations and individuals &mdash; guiding people from potential, to promise, to position.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Book Dr. Ellis</a>
+        <a href="#about" class="btn btn-ghost">Read Her Story</a>
+      </div>
+      <p class="hero-foot">Building Positive Relationships</p>
+    </div>
+    <figure class="figure" style="margin:0;">
+      <img src="hero.jpg" alt="Dr. Sabrina J. Ellis" />
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <figure class="figure" style="margin:0;">
+      <img src="alt-green-arms.jpg" alt="Dr. Sabrina J. Ellis" />
+    </figure>
+    <div>
+      <p class="idx"><span class="n">02</span> About</p>
+      <h2>From Potential to Promise<br>to Position</h2>
+      <hr class="goldrule" />
+      <div class="body" style="column-count:2;">
+        <p class="first">Dr. Sabrina J. Ellis is a proven organizational development and leadership transformation change agent for corporations and not-for-profit organizations, as well as individuals who desire personal growth coaching. She has a niche in forming efficient teams with complementing members and moving people from potential to promise to position. A John Maxwell certified coach, Dr. Ellis is a highly regarded organizational facilitator, keynote speaker, workshop leader, and author.</p>
+        <p>After receiving the 2016 President Barack Obama&rsquo;s Lifetime Achievement Award, Dr. Ellis became Chief Visionary Officer of Free to Thrive, developed to &ldquo;challenge the leader within for positive transformations without.&rdquo; Through it, she established the Recherch&eacute; Mentoring Program to influence the lives of adolescent females through mental, physical, and spiritual change.</p>
+        <p>A native of Ohio, Dr. Ellis earned a B.A. in Psychology from Notre Dame College of Cleveland, a Master of Divinity from Ashland Theological Seminary (2005) in Clinical Pastoral Counseling, and a Doctor of Ministry in Transformational Leadership (2011).</p>
+        <p>Having served as both an Executive and Senior Pastor across more than 20 years, she brings deep experience in facilitation, teaching, conflict resolution, and team building &mdash; experiences that led her to form Living in Victory Ministries, Inc. She has been keynote speaker for numerous conferences and host on Total Christian Television (TCT), reaching more than 70 million viewers worldwide.</p>
+      </div>
+      <ul class="facts">
+        <li><span class="num">20+</span><span class="cap">Years Leading</span></li>
+        <li><span class="num">3</span><span class="cap">Books &amp; an Edited Volume</span></li>
+        <li><span class="num">2016</span><span class="cap">Obama Award</span></li>
+        <li><span class="num">70M+</span><span class="cap">TCT Viewers</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section class="books" id="books">
+  <div class="wrap">
+    <div class="books-head">
+      <div>
+        <p class="idx"><span class="n">03</span> In Print</p>
+        <h2>Selected Works</h2>
+      </div>
+      <p>Words written to strengthen relationships, secure futures, and call women into their purpose.</p>
+    </div>
+
+    <div class="work">
+      <span class="wn">i.</span>
+      <a class="cover" href="https://www.amazon.com/dp/1624190790" target="_blank" rel="noopener"><span>Cover</span><img src="https://m.media-amazon.com/images/I/6149LKrEXeL._SL500_.jpg" alt="And the Women Came First book cover" loading="lazy" onerror="this.style.display='none';" /></a>
+      <div><h3><a href="https://www.amazon.com/dp/1624190790" target="_blank" rel="noopener">And the Women Came First</a></h3><p class="role">Author</p><p>A testament to the women whose faith and courage came first &mdash; and what their example calls us toward.</p><a class="amz" href="https://www.amazon.com/dp/1624190790" target="_blank" rel="noopener">On Amazon &#8599;</a></div>
+    </div>
+    <div class="work">
+      <span class="wn">ii.</span>
+      <a class="cover" href="https://www.amazon.com/dp/1545678537" target="_blank" rel="noopener"><span>Cover</span><img src="https://m.media-amazon.com/images/I/510vPtjaRCL._SL500_.jpg" alt="Wife Life: Securing Your Future book cover" loading="lazy" onerror="this.style.display='none';" /></a>
+      <div><h3><a href="https://www.amazon.com/dp/1545678537" target="_blank" rel="noopener">Wife Life: Securing Your Future</a></h3><p class="role">Author</p><p>Practical, faith-rooted guidance for women on building a secure and purposeful life together.</p><a class="amz" href="https://www.amazon.com/dp/1545678537" target="_blank" rel="noopener">On Amazon &#8599;</a></div>
+    </div>
+    <div class="work">
+      <span class="wn">iii.</span>
+      <a class="cover" href="https://www.amazon.com/dp/1498423833" target="_blank" rel="noopener"><span>Cover</span><img src="https://m.media-amazon.com/images/I/818aD+WDuWL._SL500_.jpg" alt="Advancing Church Renewal in the African-American Pentecostal Church book cover" loading="lazy" onerror="this.style.display='none';" /></a>
+      <div><h3><a href="https://www.amazon.com/dp/1498423833" target="_blank" rel="noopener">Advancing Church Renewal in the African-American Pentecostal Church</a></h3><p class="role">Author</p><p>A scholarly look at renewal, leadership, and transformation within the African-American Pentecostal tradition.</p><a class="amz" href="https://www.amazon.com/dp/1498423833" target="_blank" rel="noopener">On Amazon &#8599;</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="idx"><span class="n">04</span> Connect</p>
+    <h2>Invite Dr. Ellis</h2>
+    <hr class="goldrule" />
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Booking &amp; Speaking</h3>
+        <p>Dr. Ellis is available for keynotes, leadership workshops, coaching, and ministry engagements.</p>
+        <a href="#booking" class="btn btn-light" style="margin-top:1.4rem;">Request Booking</a>
+      </div>
+      <div class="contact-card">
+        <h3>Stay Connected</h3>
+        <p>Subscribe for updates, new releases, and where Dr. Ellis is speaking next.</p>
+        <form class="sub-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="newsletter" />
+          <p class="hp"><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <input type="email" name="email" required placeholder="Your email address" aria-label="Email address" />
+          <button type="submit" class="btn btn-light" style="margin-top:0;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="wrap">
+    <p class="idx"><span class="n">05</span> Booking</p>
+    <h2>Book Dr. Ellis</h2>
+    <hr class="goldrule" />
+    <p class="lead">Share the details of your event and her team will follow up to confirm availability. Fields marked <span style="color:var(--salmon-deep)">*</span> are required.</p>
+
+    <form class="bk-form" id="bookingForm" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+      <input type="hidden" name="form-name" value="booking" />
+      <div class="hp"><label>Leave this field empty<input type="text" name="bot-field" tabindex="-1" autocomplete="off" /></label></div>
+
+      <div class="bk-group">
+        <p class="glabel">Requestor</p>
+        <div class="grid3">
+          <div class="field"><label>Today&rsquo;s Date</label><input type="date" name="today" /></div>
+          <div class="field"><label>First Name <span class="req">*</span></label><input type="text" name="first_name" required /></div>
+          <div class="field"><label>Last Name</label><input type="text" name="last_name" /></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input type="email" name="email" required /></div>
+          <div class="field"><label>Phone <span class="req">*</span></label><input type="tel" name="phone" required /></div>
+          <div class="field"><label>Booking Dr. Ellis For <span class="req">*</span></label>
+            <select name="booking_for" required>
+              <option value="" selected disabled>Select&hellip;</option>
+              <option>Keynote / Conference</option>
+              <option>Women&rsquo;s Conference or Event</option>
+              <option>Leadership Workshop</option>
+              <option>Ministry Engagement</option>
+              <option>Executive / Organizational Coaching</option>
+              <option>Media / Interview</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="bk-group">
+        <p class="glabel">Organization</p>
+        <div class="grid2">
+          <div class="field"><label>Organization, Church, or Business Name <span class="req">*</span></label><input type="text" name="org_name" required /></div>
+          <div class="field"><label>Organizational Leader <span class="req">*</span></label><input type="text" name="org_leader" required /></div>
+          <div class="field"><label>Organization Website URL</label><input type="url" name="org_website" placeholder="https://" /></div>
+          <div class="field"><label>Social Media Handle(s)</label><input type="text" name="socials" /></div>
+        </div>
+      </div>
+
+      <div class="bk-group">
+        <p class="glabel">Event Location</p>
+        <div class="grid3">
+          <div class="field"><label>Country / Region <span class="req">*</span></label><input type="text" name="country" required /></div>
+          <div class="field"><label>City <span class="req">*</span></label><input type="text" name="city" required /></div>
+          <div class="field"><label>Zip / Postal Code <span class="req">*</span></label><input type="text" name="zip" required /></div>
+          <div class="field full"><label>Address <span class="req">*</span></label><input type="text" name="address" required /></div>
+          <div class="field full"><label>Closest Airport to the Event Site <span class="req">*</span></label><input type="text" name="airport" required /></div>
+        </div>
+      </div>
+
+      <div class="bk-group">
+        <p class="glabel">Event Details</p>
+        <div class="grid3">
+          <div class="field"><label>Date Requested &mdash; Option 1 <span class="req">*</span></label><input type="date" name="date1" required /></div>
+          <div class="field"><label>Date Requested &mdash; Option 2</label><input type="date" name="date2" /></div>
+          <div class="field"><label>Time of Event <span class="req">*</span></label><input type="text" name="time" placeholder="e.g. 7:00 PM" required /></div>
+          <div class="field"><label>Expected Attendance <span class="req">*</span></label><input type="text" name="attendance" required /></div>
+          <div class="field"><label>Event Dress Code <span class="req">*</span></label><input type="text" name="dress" required /></div>
+          <div class="field full"><label>Event Theme <span class="req">*</span></label><input type="text" name="theme" required /></div>
+          <div class="field full"><label>Event Synopsis <span class="req">*</span></label><textarea name="synopsis" required></textarea></div>
+        </div>
+        <div class="grid2" style="margin-top:20px;">
+          <div class="field"><label>Vendor space available for merchandise sales? <span class="req">*</span></label>
+            <div class="radio-row">
+              <label><input type="radio" name="vendor" value="Yes" required /> Yes</label>
+              <label><input type="radio" name="vendor" value="No" /> No</label>
+            </div>
+          </div>
+          <div class="field"><label>On-site assistance for managing product sales? <span class="req">*</span></label>
+            <div class="radio-row">
+              <label><input type="radio" name="assist" value="Yes" required /> Yes</label>
+              <label><input type="radio" name="assist" value="No" /> No</label>
+            </div>
+          </div>
+        </div>
+        <div class="grid2" style="margin-top:20px;">
+          <div class="field full"><label>Projected Honorarium Budget <span class="req">*</span></label><input type="text" name="honorarium" required /></div>
+        </div>
+      </div>
+
+      <div class="bk-submit">
+        <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="wrap">
+    <div class="fbrand">Dr. Sabrina J. <span>Ellis</span></div>
+    <div class="ftag">Building Positive Relationships</div>
+    <div class="credit">&copy; <span id="yr"></span> Dr. Sabrina J. Ellis &nbsp;&middot;&nbsp; PR by The Jasmine Delana Brand</div>
+  </div>
+</footer>
+
+<!-- COOKIE CONSENT -->
+<div class="cookie-bar" id="cookieBar" role="dialog" aria-label="Cookie consent">
+  <div class="cookie-inner">
+    <p>We use cookies to analyze site traffic and improve your experience. You can accept or decline analytics cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-decline" id="cookieDecline">Decline</button>
+      <button class="btn btn-accept" id="cookieAccept">Accept</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  /* Cookie banner controls Google Analytics via Consent Mode (the tag itself loads in <head>) */
+  (function(){
+    var bar=document.getElementById('cookieBar');
+    var consent=localStorage.getItem('cookie-consent');
+    if(consent!=='accepted' && consent!=='declined' && bar){ bar.classList.add('show'); }
+    function choose(v){
+      localStorage.setItem('cookie-consent', v);
+      if(bar) bar.classList.remove('show');
+      if(window.gtag){ gtag('consent','update',{ analytics_storage: (v==='accepted'?'granted':'denied') }); }
+    }
+    var a=document.getElementById('cookieAccept'), d=document.getElementById('cookieDecline');
+    if(a) a.addEventListener('click', function(){ choose('accepted'); });
+    if(d) d.addEventListener('click', function(){ choose('declined'); });
+  })();
+
+  var nav=document.getElementById('nav');
+  var onScroll=function(){ nav.classList.toggle('scrolled', window.scrollY>40); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  var f=document.getElementById('bookingForm');
+  if(f){
+    var t=f.elements['today']; if(t && !t.value){ t.value=new Date().toISOString().slice(0,10); }
+  }
+</script>
+</body>
+</html>
